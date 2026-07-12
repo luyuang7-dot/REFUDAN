@@ -20,3 +20,5 @@ __pycache__
 *.pyc
 services/profile-collector/.venv
 temp
+work-github.json
+work-payload.json
